@@ -52,3 +52,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--site-blue); out
   .cover-2 .logo img { max-width: 100%; height: auto; }
   .cover-2 .jumbotron-heading { white-space: normal; }
 }
+
+/* Theaterstudio pause notice and links to the current Acta Est projects. */
+.studio-pause-copy { margin: 1.5rem 0; color: #01354A; }
+.studio-pause-copy p { color: inherit; font-size: 1rem; line-height: 1.65; margin-bottom: 1rem; }
+.studio-pause-copy .studio-pause-outlook { font-weight: 600; }
+.studio-projects { display: grid; gap: .85rem; margin: 1.5rem 0 2rem; }
+.cover-2 a.studio-project { display: flex; align-items: center; gap: 1rem; min-height: 88px; padding: 1rem 1.2rem; background: #fff; color: #01354A; border: 1px solid #e1e4e6; border-radius: 14px; box-shadow: 0 3px 12px rgba(1,53,74,.08); text-align: left; text-decoration: none; transition: box-shadow .18s ease, border-color .18s ease; }
+.studio-project img { display: block; flex-shrink: 0; width: 48px; height: 42px; object-fit: contain; }
+.studio-project-brand { display: block; font-size: .75rem; line-height: 1.4; letter-spacing: .08em; }
+.studio-project-name { display: block; font-size: 1.05rem; line-height: 1.4; font-weight: 700; overflow-wrap: anywhere; }
+.studio-project-arrow { margin-left: auto; font-size: 1.3rem; }
+.cover-2 a.studio-project:hover { background: #fff; color: #01354A; box-shadow: 0 5px 16px rgba(1,53,74,.15); }
+.cover-2 a.studio-project-theater:hover { border-color: #9587B6; }
+.cover-2 a.studio-project-praxis:hover { border-color: #006600; }
+.cover-2 a.studio-project:focus-visible { outline: 3px solid #01354A; outline-offset: 3px; }
