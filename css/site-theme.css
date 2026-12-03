@@ -1,0 +1,54 @@
+/* Shared Acta Est design roles: neutral surfaces, blue text and site accents. */
+:root {
+  --site-accent: #B52A2D;
+  --site-accent-hover: #8C2023;
+  --site-blue: #01354A;
+  --site-neutral: #AAAAAA;
+}
+.cover-2 .navbar-dark .navbar-nav .nav-link,
+.cover-2 .jumbotron-heading,
+.cover-2 p.lead {
+  color: var(--site-blue);
+  text-shadow: none;
+}
+.cover-2 .navbar-nav .nav-link { border-bottom-color: var(--site-accent); }
+.cover-2 .navbar-nav .nav-link:hover,
+.cover-2 .navbar-nav .nav-link:focus-visible { border-bottom-width: 3px; }
+.cover-2 .navbar-dark .navbar-toggler {
+  background-color: var(--site-blue);
+  border-color: var(--site-blue);
+  min-width: 44px;
+  min-height: 44px;
+}
+.cover-2 .navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23FFFFFF' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.cover-2 .navbar-nav { flex-wrap: wrap; }
+.cover-2 .navbar-collapse { min-width: 0; }
+body section .divider, .footer-5 .divider { background-color: var(--site-neutral); }
+body section .btn-danger, body section .btn-success {
+  background-color: var(--site-accent);
+  border-color: var(--site-accent);
+  color: #fff;
+}
+body section .btn-danger:hover, body section .btn-success:hover {
+  background-color: var(--site-accent-hover);
+  border-color: var(--site-accent-hover);
+  color: #fff;
+}
+#contact, #contact .container .contact-details { background-color: var(--site-accent); }
+#contact .divider { background-color: #fff; }
+body section:not(.cover-2):not(#contact) a[href]:not(.btn):not(.nav-link):not(.list-group-item),
+.footer-5 .copyright a[href] { color: #005ca9; text-decoration: underline; }
+body section:not(.cover-2):not(#contact) a[href]:not(.btn):not(.nav-link):not(.list-group-item):hover,
+.footer-5 .copyright a[href]:hover { color: #004477; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--site-blue); outline-offset: 3px; }
+@media (max-width: 991.98px) {
+  .cover-2 { overflow-x: clip; }
+  .cover-2 .cover-container { display: block; width: 100%; max-width: 100%; }
+  .cover-2 .cover-inner { display: block; width: 100%; min-width: 0; }
+  .cover-2 .cover-inner .row > [class*="col-"] { min-width: 0; max-width: 100%; }
+  .cover-2 .logo { margin-left: 0 !important; margin-right: 0 !important; }
+  .cover-2 .logo img { max-width: 100%; height: auto; }
+  .cover-2 .jumbotron-heading { white-space: normal; }
+}
