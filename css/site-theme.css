@@ -87,3 +87,7 @@ html, body { max-width: 100%; overflow-x: clip; }
   .cover-2 .jumbotron-heading { font-size: 2rem; }
   .cover-2 a.studio-project { padding: 1rem; gap: .75rem; }
 }
+
+@media (max-width: 767.98px) {
+  #ch .img-rounded { max-width: 100%; height: auto; }
+}
