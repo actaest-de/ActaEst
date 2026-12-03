@@ -67,3 +67,23 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--site-blue); out
 .cover-2 a.studio-project-theater:hover { border-color: #9587B6; }
 .cover-2 a.studio-project-praxis:hover { border-color: #006600; }
 .cover-2 a.studio-project:focus-visible { outline: 3px solid #01354A; outline-offset: 3px; }
+
+/* Keep the hero within the viewport and give its copy the same breathing room as the body. */
+html, body { max-width: 100%; overflow-x: clip; }
+.cover-2 .cover-container { display: block; width: 100%; max-width: 100%; }
+.cover-2 .cover-inner { display: block; min-width: 0; }
+.cover-2 .cover-inner > .row { margin-left: 0; margin-right: 0; align-items: flex-start; }
+.cover-2 .cover-inner > .row > [class*="col-"] { min-width: 0; }
+.cover-2 .logo { margin-left: 0 !important; margin-right: 0 !important; }
+.cover-2 .studio-intro { padding-left: clamp(24px, 3.5vw, 48px); padding-right: clamp(24px, 3.5vw, 48px); }
+.cover-2 .jumbotron-heading { white-space: normal; overflow-wrap: break-word; }
+.studio-pause-copy { margin-top: 2rem; margin-bottom: 2rem; }
+.studio-pause-copy p { margin-bottom: 1.4rem; line-height: 1.75; }
+.studio-projects { min-width: 0; }
+.studio-project > span { min-width: 0; }
+@media (max-width: 575.98px) {
+  .cover-2 .cover-inner { padding-left: 0; padding-right: 0; }
+  .cover-2 .studio-intro { padding-left: 32px; padding-right: 32px; }
+  .cover-2 .jumbotron-heading { font-size: 2rem; }
+  .cover-2 a.studio-project { padding: 1rem; gap: .75rem; }
+}
