@@ -187,3 +187,15 @@ section[id^="gallery-"] .row { margin-top: 1.5rem !important; }
   #ch .studio-bio-layout { grid-template-columns: 80px minmax(0, 1fr); gap: 16px; }
   #ch .studio-bio-photo { width: 80px; height: 80px; }
 }
+
+/* One stable row: portrait left, heading and full biography together right. */
+#ch .studio-bio-layout { grid-template-columns: 120px minmax(0, 1fr); align-items: start; }
+#ch .studio-bio-portrait { grid-column: 1; grid-row: 1; align-self: start; }
+#ch .studio-bio-text { grid-column: 2; grid-row: 1; min-width: 0; }
+#ch .studio-bio-heading h3 { margin: 0 0 16px; text-align: left; }
+#ch .studio-bio-heading h3 small { font-size: .85rem; line-height: 1.5; padding-top: 4px; padding-bottom: 0; }
+#ch .studio-bio-text .studio-biography { margin: 0; width: 100%; }
+#ch .studio-bio-photo { position: static; transform: none; animation: none; }
+@media (max-width: 575.98px) {
+  #ch .studio-bio-layout { grid-template-columns: 80px minmax(0, 1fr); }
+}
