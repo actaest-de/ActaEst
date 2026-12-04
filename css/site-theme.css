@@ -152,3 +152,10 @@ section[id^="gallery-"] .row { margin-top: 1.5rem !important; }
   .cover-2 .studio-intro { padding-top: 3rem; }
   .cover-2 .studio-main-logo { max-width: 340px; }
 }
+
+/* Compact the three section transitions, including inherited 5rem container margins. */
+#classes > .container { margin-bottom: 0; }
+#classes { padding-bottom: 8px; }
+#hobby, #international, #events { padding-top: 8px; padding-bottom: 8px; }
+#hobby > .container, #international > .container, #events > .container { margin-top: 0; margin-bottom: 0; }
+#hobby > .container > h2, #international > .container > h2, #events > .container > h2 { margin-top: 0; padding-top: 0; }
