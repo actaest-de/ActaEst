@@ -91,3 +91,35 @@ html, body { max-width: 100%; overflow-x: clip; }
 @media (max-width: 767.98px) {
   #ch .img-rounded { max-width: 100%; height: auto; }
 }
+
+@font-face { font-family: Caveat; src: url('../fonts/caveat-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+.cover-2 .studio-handwritten { display: inline-block; font-family: Caveat, cursive; font-weight: 400; font-size: clamp(2.6rem, 5vw, 3.8rem); color: #01354A; letter-spacing: .75px; transform: skewX(7deg); line-height: 1.15; }
+.studio-disclosure { border-bottom: 1px solid #dfe1e5; margin-top: .5rem; margin-bottom: .75rem; }
+.studio-disclosure > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 1rem; padding: 1.1rem 0; color: #01354A; }
+.studio-disclosure > summary::-webkit-details-marker { display: none; }
+.studio-disclosure > summary::after { content: ''; width: 10px; height: 10px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); flex-shrink: 0; margin: 0 .4rem .3rem auto; }
+.studio-disclosure[open] > summary::after { transform: rotate(225deg); margin-top: .4rem; }
+.studio-disclosure > summary h3, .studio-disclosure > summary h5 { margin: 0; text-align: left; }
+.studio-disclosure-body { padding: .5rem 0 1.25rem; }
+.studio-disclosure > summary:focus-visible { outline: 3px solid #01354A; outline-offset: 4px; }
+.event-carousel { max-width: 1000px; margin: 0 auto; }
+.event-carousel-stage { position: relative; overflow: hidden; height: clamp(280px, 52vw, 540px); }
+.event-slide { position: absolute; width: 50%; left: 25%; height: 100%; margin: 0; }
+.event-slide.is-prev { transform: translateX(-103%); opacity: .65; }
+.event-slide.is-next { transform: translateX(103%); opacity: .65; }
+.event-slide.is-active { z-index: 1; }
+.event-poster { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.event-poster img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.event-carousel-controls { display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin: 1.2rem 0; }
+.event-carousel-controls button { width: 46px; height: 46px; border: 1px solid #01354A; border-radius: 50%; background: #fff; color: #01354A; font: 32px/1 Arial, sans-serif; cursor: pointer; }
+.event-carousel-caption { max-width: 600px; margin: 1.25rem auto 0; padding: 0 1.5rem; text-align: center; }
+.event-carousel-caption p { text-align: center !important; }
+#contact.studio-contact { position: static; padding: 3rem 0; background: #B52A2D; color: #fff; }
+#contact.studio-contact > .container { position: static; pointer-events: auto; margin: 0 auto; background: transparent; }
+#contact.studio-contact h2, #contact.studio-contact p, #contact.studio-contact .studio-contact-email a { color: #fff; text-align: center !important; }
+#contact.studio-contact h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+#contact.studio-contact .studio-contact-email { margin: 1.5rem 0; font-size: 1.1rem; }
+#contact.studio-contact .studio-contact-email a { text-decoration: underline; overflow-wrap: anywhere; }
+#contact.studio-contact .studio-projects { max-width: 520px; margin: 2rem auto 0; padding: 0 1rem; }
+#contact.studio-contact a.studio-project { display: flex; align-items: center; gap: 1rem; min-height: 88px; padding: 1rem 1.2rem; background: #fff; color: #01354A; border: 1px solid #e1e4e6; border-radius: 14px; text-decoration: none; text-align: left; }
+#contact.studio-contact a.studio-project:hover { box-shadow: 0 5px 16px rgba(0,0,0,.18); }
