@@ -159,3 +159,18 @@ section[id^="gallery-"] .row { margin-top: 1.5rem !important; }
 #hobby, #international, #events { padding-top: 8px; padding-bottom: 8px; }
 #hobby > .container, #international > .container, #events > .container { margin-top: 0; margin-bottom: 0; }
 #hobby > .container > h2, #international > .container > h2, #events > .container > h2 { margin-top: 0; padding-top: 0; }
+
+/* Short project links and clean alignment of the studio introduction. */
+.cover-2 .navbar-nav .studio-nav-project { display: flex; align-items: center; gap: 6px; }
+.studio-nav-project img { display: block; width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; }
+.cover-2 .studio-slogan .studio-handwritten { transform: none; }
+.cover-2 .studio-brand-group, .cover-2 .studio-intro { padding-top: 2rem; }
+#ch > .container-fluid { display: flow-root; padding-bottom: 24px; }
+#ch + section { clear: both; margin-top: 24px; }
+@media (min-width: 992px) {
+  .cover-2 .navbar-nav { flex-wrap: nowrap; width: 100%; justify-content: center; }
+  .cover-2 .navbar-nav .nav-link { white-space: nowrap; margin-left: 3px; margin-right: 3px; padding-left: 6px; padding-right: 6px; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .cover-2 .navbar-nav .nav-link { font-size: .72rem; padding-left: 4px; padding-right: 4px; margin-left: 2px; margin-right: 2px; }
+}
