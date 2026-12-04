@@ -174,3 +174,16 @@ section[id^="gallery-"] .row { margin-top: 1.5rem !important; }
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .cover-2 .navbar-nav .nav-link { font-size: .72rem; padding-left: 4px; padding-right: 4px; margin-left: 2px; margin-right: 2px; }
 }
+
+/* A compact portrait and a separate, aligned biography column. */
+#ch .studio-bio-layout { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: start; gap: 24px; max-width: 720px; margin: 24px auto 0; }
+#ch .studio-bio-portrait { margin: 0; padding: 0; }
+#ch .studio-bio-photo { display: block; float: none; width: 120px; height: 120px; max-width: 100%; margin: 0; padding: 0; border-radius: 50%; object-fit: cover; }
+#ch .studio-biography { width: 100%; max-width: none; min-width: 0; margin: 0; }
+#ch .studio-biography > summary { padding-top: 0; padding-bottom: 16px; }
+#ch .studio-biography .constrain-width { max-width: 100%; }
+#ch .studio-biography .studio-disclosure-body { padding-bottom: 16px; }
+@media (max-width: 575.98px) {
+  #ch .studio-bio-layout { grid-template-columns: 80px minmax(0, 1fr); gap: 16px; }
+  #ch .studio-bio-photo { width: 80px; height: 80px; }
+}
